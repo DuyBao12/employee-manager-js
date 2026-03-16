@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section id="searchI">
+      <h2>Nhập Mã nhân viên</h2>
+      <input id="searchInput" type="text" />
+      <button id="searchBtn">Tìm kiếm</button>
+      <a href="../ThemNV/add.html">Thêm mới nhân viên</a>
+      <button id="update">Sửa thông tin</button>
+    </section>
+    <section id="add">
+      <div class="info">
+        <h2>Mã nhân viên</h2>
+        <input type="text" id="maNV" />
+        <h2>Số điện thoại</h2>
+        <input type="text" id="soDT" />
+        <h2>email</h2>
+        <input type="email" id="email" />
+      </div>
+      <div class="info">
+        <h2>Họ & tên</h2>
+        <input type="text" id="hoTen" />
+        <h2>Tài khoản</h2>
+        <input type="text" id="taiKhoan" />
+        <h2>Năm sinh</h2>
+        <input type="text" id="namSinh" />
+      </div>
+    </section>
+    <section>
+      <table>
+        <thead>
+          <tr>
+            <th>STT</th>
+            <th>Mã NV</th>
+            <th>Số điện thoại</th>
+            <th>Email</th>
+            <th>Họ & tên</th>
+            <th>Tài khoản</th>
+            <th>Năm sinh</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id="employeeContainer"></tbody>
+      </table>
+    </section>
+    <script src="index.js"></script>
+  </body>
+</html>
